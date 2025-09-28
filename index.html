@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Course Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h2 {
+            text-align: center;
+        }
+        .form-group {
+            margin: 15px 0;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h2>ONLINE COURSE REGISTRATION FORM</h2>
+    
+    <div class="form-group">
+        <label for="surname">Surname:</label>
+        <input type="text" id="surname" name="surname" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="middleName">Middle Name:</label>
+        <input type="text" id="middleName" name="middleName">
+    </div>
+
+    <div class="form-group">
+        <label>Select the level of course you are applying for:</label>
+        <select id="courseLevel" name="courseLevel" required>
+            <option value="certificate">Certificate</option>
+            <option value="diploma">Diploma</option>
+            <option value="degree">Degree</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="course">Select the Course you would like to pursue:</label>
+        <select id="course" name="course" required>
+            <option value="informationTechnology">Information Technology</option>
+            <option value="electricalEngineering">Electrical Engineering</option>
+            <option value="mechanicalEngineering">Mechanical Engineering</option>
+        </select>
+    </div>
+    
+    <input type="submit" value="Register">
+</body>
+</html>
